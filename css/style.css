@@ -1,0 +1,18 @@
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Bengali",sans-serif;background:#101410;color:#eef2e6;line-height:1.55}
+header{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.4rem clamp(1rem,5vw,3rem);background:repeating-linear-gradient(115deg,#1a241a 0 14px,#141c14 14px 28px);border-bottom:4px solid #d8c690}
+h1{margin:0;font-size:clamp(1.7rem,5vw,2.6rem)}header p{margin:.25rem 0 0;color:#c9d4b8}
+button{cursor:pointer;border:1px solid #5a6b4a;background:#22301f;color:#eef2e6;border-radius:.6rem;padding:.5rem .9rem;font:inherit}
+button:hover,button.on{background:#d8c690;color:#1a241a;font-weight:700}
+nav{display:flex;flex-wrap:wrap;gap:.5rem;padding:.8rem clamp(1rem,5vw,3rem);background:#161e16;position:sticky;top:0;z-index:5}
+main{max-width:1080px;margin:0 auto;padding:1rem clamp(1rem,4vw,2rem) 3rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+.card{background:#1b251b;border:1px solid #35452f;border-radius:1rem;padding:1rem}
+.card h3{margin:.2rem 0}.sci{font-style:italic;color:#d8c690}.tag{display:inline-block;padding:.1rem .55rem;border-radius:1rem;background:#33452c;font-size:.82rem;margin:.15rem .2rem .15rem 0}
+.tag.warn{background:#6b4a1f}.tag.ok{background:#2e5b34}
+.bar{height:.65rem;background:#0c100c;border-radius:1rem;overflow:hidden;margin:.3rem 0}.bar i{display:block;height:100%;background:repeating-linear-gradient(90deg,#e8e2cc 0 8px,#3a3a2e 8px 16px)}
+input,select,textarea{width:100%;padding:.55rem;border-radius:.55rem;border:1px solid #5a6b4a;background:#0f150f;color:#eef2e6;font:inherit;margin:.25rem 0 .7rem}
+label{font-weight:600}.row{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}.muted{color:#b9c6a4}.big{font-size:2rem;font-weight:800;color:#d8c690}
+.err{color:#ffb3a0;min-height:1.4em}.okmsg{color:#a8e0a0}footer{padding:1.2rem;text-align:center;color:#93a37e;border-top:1px solid #2c3a28}
+.timeline{border-left:3px solid #d8c690;padding-left:1rem}.timeline div{margin:.8rem 0}
+.quizopt{display:block;width:100%;text-align:left;margin:.4rem 0}
+@media(max-width:480px){header{flex-direction:column;align-items:flex-start}nav{position:static}}
